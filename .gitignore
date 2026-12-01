@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.backup
+*.charts_backup
+*.dataset_backup
+*.deg_backup
+*.external_backup
+*.go_backup
+*.ml_backup
+*.shap_backup
+.ipynb_checkpoints/
+.DS_Store
+.env
+.streamlit/secrets.toml
